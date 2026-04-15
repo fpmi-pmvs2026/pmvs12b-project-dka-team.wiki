@@ -2,6 +2,9 @@
 
 Документация проекта **NewsAppDemo**.
 
+Публичная версия документации (GitHub Pages):
+- [https://fpmi-pmvs2026.github.io/pmvs12b-project-dka-team/](https://fpmi-pmvs2026.github.io/pmvs12b-project-dka-team/)
+
 ## Краткое описание задачи
 
 Необходимо реализовать Android-приложение для получения новостей через NewsAPI с возможностью:
